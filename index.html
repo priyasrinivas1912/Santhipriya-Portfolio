@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Santhipriya</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Portfolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 fade-in">
+                    <h1>Hi, I'm <span class="gradient-text">Santhipriya</span></h1>
+                    <p>Full Stack Developer | Problem Solver | Designer</p>
+                    <div class="d-flex gap-3 mb-3">
+                        <button class="btn btn-primary"
+                            onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Get In
+                            Touch</button>
+                        <button class="btn btn-outline"
+                            onclick="document.getElementById('projects').scrollIntoView({behavior: 'smooth'})">View
+                            Work</button>
+                    </div>
+                    <div class="hero-social-links">
+                        <a href="https://github.com/priyasrinivas1912" target="_blank" title="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/santhipriya-mopidevi" target="_blank" title="LinkedIn">
+                            <i class="fa-brands fa-linkedin"></i>
+                        </a>
+                        <a href="mailto:santhipriyamopidevi@gmail.com" title="Email">
+                            <i class="fa-solid fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-img">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+                <div>
+                    <h3 class="mb-3">Hello! I'm a passionate Full Stack Developer</h3>
+                    <p class="mb-3">I specialize in building innovative solutions that solve real-world problems. With
+                        expertise in Python, React, Node.js, and cloud technologies, I create applications that are both
+                        functional and impactful. My work spans from AI-powered analytics systems to accessibility
+                        solutions that make technology more inclusive.</p>
+                    <p class="mb-3">I'm particularly passionate about leveraging machine learning and computer vision to
+                        create intelligent applications. My approach combines strong problem-solving skills with visual
+                        design understanding to deliver user-centric solutions.</p>
+                    <p>When I'm not coding, I'm exploring new technologies, contributing to open-source projects, and
+                        finding creative ways to make technology more accessible to everyone.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="container">
+            <h2 class="section-title">My Skills</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="skill-card">
+                        <i class="fa-brands fa-python"></i>
+                        <h4>Programming Languages</h4>
+                        <p>Python, JavaScript, C++</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="skill-card">
+                        <i class="fa-brands fa-react"></i>
+                        <h4>Frontend Development</h4>
+                        <p>React, HTML, CSS, Bootstrap</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="skill-card">
+                        <i class="fa-brands fa-node-js"></i>
+                        <h4>Backend Development</h4>
+                        <p>Node.js, MySQL</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="skill-card">
+                        <i class="fa-solid fa-lightbulb"></i>
+                        <h4>Problem Solving</h4>
+                        <p>Data Structures & Algorithms</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="skill-card">
+                        <i class="fa-brands fa-aws"></i>
+                        <h4>Cloud & DevOps</h4>
+                        <p>AWS, Git, GitLab</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="skill-card">
+                        <i class="fa-solid fa-palette"></i>
+                        <h4>Professional Skills</h4>
+                        <p>Visual Design, Team Collaboration, Design Understanding</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="project-card">
+                        <div class="project-img">
+                            <i class="fa-brands fa-youtube"></i>
+                        </div>
+                        <div class="project-content">
+                            <h4>Automated YouTube Comment Analysis</h4>
+                            <p>Designed and implemented a robust automated pipeline that extracts, classifies, and
+                                analyzes YouTube comments with high data extraction accuracy. Features CSV export
+                                functionality for streamlined reporting.</p>
+                            <div class="mb-2">
+                                <span class="badge bg-primary me-1">Python</span>
+                                <span class="badge bg-primary me-1">Machine Learning</span>
+                                <span class="badge bg-primary">NLP</span>
+                            </div>
+                            <a href="https://github.com/priyasrinivas1912/YTCommentAnalysis" target="_blank"
+                                class="btn btn-primary btn-sm mt-2">
+                                <i class="fa-brands fa-github me-1"></i>View on GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="project-card">
+                        <div class="project-img">
+                            <i class="fa-solid fa-eye"></i>
+                        </div>
+                        <div class="project-content">
+                            <h4>Eye Controlled Mouse</h4>
+                            <p>An innovative accessibility solution enabling hands-free computer interaction through
+                                real-time eye tracking. Engineered with blink detection and dwell-time algorithms to
+                                simulate mouse clicks for seamless navigation.</p>
+                            <div class="mb-2">
+                                <span class="badge bg-primary me-1">Python</span>
+                                <span class="badge bg-primary me-1">Computer Vision</span>
+                                <span class="badge bg-primary">OpenCV</span>
+                            </div>
+                            <a href="https://github.com/priyasrinivas1912/EyeControlledMouse" target="_blank"
+                                class="btn btn-primary btn-sm mt-2">
+                                <i class="fa-brands fa-github me-1"></i>View on GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="contact-info">
+                        <h4 class="mb-4">Contact Information</h4>
+                        <div class="contact-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <div>
+                                <h6>Email</h6>
+                                <p>santhipriyamopidevi@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fa-solid fa-phone"></i>
+                            <div>
+                                <h6>Phone</h6>
+                                <p>+91 8121619965</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fa-solid fa-map-marker-alt"></i>
+                            <div>
+                                <h6>Location</h6>
+                                <p>Mopidevi, Krishna district, Andhra Pradesh</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <form id="contactForm">
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" placeholder="Your Email" required>
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="social-links mb-3">
+                <a href="https://github.com/priyasrinivas1912" target="_blank" title="GitHub"><i
+                        class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/santhipriya-mopidevi" target="_blank" title="LinkedIn"><i
+                        class="fa-brands fa-linkedin"></i></a>
+                <a href="mailto:santhipriyamopidevi@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+                <a href="tel:+918121619965" title="Phone"><i class="fa-solid fa-phone"></i></a>
+            </div>
+            <p>&copy; 2025 Santhipriya. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
